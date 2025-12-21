@@ -182,11 +182,11 @@
     "Income_2023": 23754
   },
   {
-    "SubRegion": "City of London",
-    "Total_Crime": 9129,
-    "Violent_Crime": 1435,
-    "Non_Violent_Crime": 7694,
-    "Income_2023": 79555
+    "SubRegion": "London",
+    "Total_Crime": 949420,
+    "Violent_Crime": 240206,
+    "Non_Violent_Crime": 709214,
+    "Income_2023": 49700
   },
   {
     "SubRegion": "Hampshire",
